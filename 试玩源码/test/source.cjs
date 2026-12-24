@@ -1,0 +1,1 @@
+module.exports=['engine.js','chapters.js','systems.js','heroes.js','harbor.js','treasury.js',...(require('fs').existsSync('training.js')?['training.js']:[]),'battlefields.js'].map(f=>require('fs').readFileSync(f,'utf8')).join('\n');
