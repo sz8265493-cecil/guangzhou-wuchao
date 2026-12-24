@@ -1,0 +1,56 @@
+:root{--axart:url('@series/axiao');--axplate:url('@series/axfull')}
+.face.ax-ordinary,.storyArt .storySilk.ax-ordinary,.storyArt .storySilk.ax-revealed{
+ background-image:var(--axart);background-position:left center;background-repeat:no-repeat;background-size:200% 100%
+}
+.storyArt .storySilk.ax-revealed{background-position:right center}
+.storyArt .storySilk.ax-ordinary,.storyArt .storySilk.ax-revealed{aspect-ratio:3/4}
+.face.ax-ordinary{background-size:260% auto;background-position:8% 15%}
+.standing.ax-full{background-image:var(--axplate);background-size:100% 100%;background-position:center}
+.axJoining{font-size:.88rem;color:#f6d399;margin:.25em 0}
+.courses,.outfit{margin:.65rem 0;padding:.6rem 0;border-block:1px solid #d5b67d47;text-align:left}
+.courses>div:first-child,.outfit>div:first-child{display:flex;align-items:baseline;flex-wrap:wrap;gap:.25rem .6rem;margin-bottom:7px;color:#f5d59f}
+.courses small,.outfit small,.outfit p{font-size:.82rem;line-height:1.5;color:#c3d4c9}
+.outfit p{margin:.4rem 0 0}
+.courseRow,.outfitRow{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.45rem}
+.outfitRow{grid-template-columns:repeat(4,minmax(0,1fr))}
+.courseRow button,.outfitRow button{display:block;border:1px solid #8bbcb460;border-radius:5px;padding:.47rem .57rem;color:#c9ddce;background:#0c262b73;line-height:1.45;text-align:left;white-space:normal;min-width:0}
+.outfitRow button{font-size:.88rem;text-align:center;padding:.48rem .15rem}
+.courseRow button b{display:block;letter-spacing:.08em}
+.courseRow button span{font-size:.87rem;font-weight:400}
+.courseRow button[aria-pressed=true],.outfitRow button[aria-pressed=true]{border-color:#efc783;background:#69401f70;color:#ffe3ad;opacity:1}
+.courseConfirm{color:#f5d59f;font-size:1.1rem}
+@media(max-width:490px){.outfitRow{grid-template-columns:repeat(2,minmax(0,1fr))}.courseRow button{padding:.48rem}.courses small{font-size:.8rem}.courseRow button span{font-size:.84rem}}
+@media(min-width:901px){
+ .dialog.preparation .draftFoot{position:sticky;bottom:-16px;background:#0d282cfa;border-top:1px solid #cbaa6c73;padding:10px 6px;z-index:2}
+ .dialog.preparation .draftWrap{padding-bottom:8px}
+ .dialog.preparation .recruit .face{width:33%;max-width:58px}
+ .dialog.preparation .recruit{padding:6px}
+ .dialog.preparation .recruit small{line-height:1.25}
+ .dialog.preparation .recruit:nth-child(10){grid-column:span 3}
+ .dialog.preparation .recruit:nth-child(10)>span:nth-child(2){display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 16px}
+ .dialog.preparation .recruit:nth-child(10) .face{width:40px;height:40px}
+ .dialog.preparation .outfit p{min-height:2.6em}
+}
+
+/* 同一双联画内的原始比例为半身 3:4、全身 1:3。 */
+:root{--fars:url(@series/persia);--farsBody:url(@series/persia-full)}
+.persian{--side:0%}.persian.zaynab{--side:100%}
+.face.persian,.storyArt .storySilk.persian{background-image:var(--fars)!important;background-repeat:no-repeat;background-size:200% auto!important;background-position:var(--side) 22%!important}
+.storyArt .storySilk.persian{aspect-ratio:3/4;background-position:var(--side) center!important}
+.standing.persian{background:var(--farsBody) var(--side) 50% / 200% 100% no-repeat;aspect-ratio:1/3}
+.figureZoom .standing.persian{width:68px;margin:auto}.folio .standing.persian{width:min(75vw,24vh,275px)}
+.mateCard{display:flex;align-items:center;gap:13px;text-align:left;background:#efdfc2;color:#402e24;border:1px solid #bf955b;padding:7px 12px;border-radius:5px;width:100%}
+.mateCard .face.persian{display:block;width:58px;height:58px;border:1px solid #bc8550;border-radius:50%;flex:none}
+.mateCard b,.mateCard small{display:block;font-size:.94rem;line-height:1.48}
+.mateCard small{font-size:.8rem;color:#745037}
+.mateCard strong{font-weight:600;margin-left:auto;font-size:.84rem;color:#84311a}
+.dialog.mateFolio{width:min(765px,96vw);background:#142f32;color:#f3dfbd;padding:18px;border:1px solid #b99355}
+.mateFolio .mateSpread{display:grid;grid-template-columns:min(26vw,23vh,242px) 1fr;gap:17px;align-items:center}
+.mateSpread article{padding:18px 20px;background:#f7edd5;color:#302b20;border:1px solid #c1965c}
+.mateSpread article h3{font:700 1.55rem var(--song);margin:.4em 0}
+.mateSpread p{font:1.02rem/1.7 var(--song);margin:0 0 12px}
+.mateSpread dl{margin:0}.mateSpread dd{margin:3px 0 8px;line-height:1.5;font-size:.91rem}
+.mateSpread dt{font-weight:700;color:#813c26}
+@media(max-width:560px){.mateCard{gap:7px;padding:6px}.mateCard strong{width:2.7em;flex:none}.figureZoom .standing.persian{width:55px}.dialog.mateFolio{padding:10px}.mateFolio .mateSpread{display:block}.mateSpread .standing{float:left;width:32%;margin:0 13px 4px 0}.mateSpread article{padding:13px}.mateSpread article:after{display:block;clear:both;content:''}}
+.dialog.mateFolio .mateSpread h3,.dialog .mateCard b{color:#492916!important}
+.dialog .mateCard:hover{background:#f8e8c5}

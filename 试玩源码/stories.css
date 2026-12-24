@@ -1,0 +1,108 @@
+/* 船员小传。人物页入口、深色画轴与浅色册页。 */
+.heroPage .storyEntry{
+ display:flex;align-items:center;gap:.75em;padding:.55rem 1rem;min-height:48px;
+ background:linear-gradient(110deg,#305451,#0e3335);border:1px solid #c8ac71;
+ box-shadow:inset 0 0 0 3px #0b2f3090;color:#ffe1a9;border-radius:4px;text-align:left
+}
+.storyEntry b{font:700 1.15rem var(--song);letter-spacing:.14em}
+.storyEntry .icon{width:1.42em;height:1.42em}
+.storyEntry span{color:#f5e6c8;font-size:.93rem}
+.storyEntry strong{font:400 1.85rem/1 var(--song)}
+.storyMarks{display:flex;gap:.4em;margin-left:auto}
+.storyMarks i{width:.54em;height:.54em;border:1px solid #e4d1a5;transform:rotate(45deg)}
+.storyMarks .lit{background:#f5d28e}
+
+.dialog.storyBook{
+ width:min(970px,calc(100vw - 30px));max-height:calc(100dvh - 36px);
+ display:block;overscroll-behavior:contain;outline:none;padding:0;
+ background:#0f3132;color:var(--ink);scrollbar-color:#b09b72 #0f3132
+}
+.storyBook>h2{display:none}
+.storyBar{
+ display:flex;align-items:center;justify-content:space-between;padding:9px 24px;gap:.6em;
+ background:linear-gradient(110deg,#1b4040,#0e292e);color:#ebdfc5;border-bottom:1px solid #bfa16a;
+ position:sticky;top:0;z-index:2
+}
+.storyBar b{font:700 1.07rem var(--song);letter-spacing:.09em}
+.storyBar span{color:var(--gold);font-variant-numeric:tabular-nums}
+.storyReturn{font-size:1rem;padding:.55em .78em;min-height:40px;border:1px solid #c5ad797a;color:#ffe1a9;border-radius:4px}
+.storySpread{display:grid;grid-template-columns:32% minmax(0,1fr)}
+.storySpread aside{
+ display:flex;flex-direction:column;justify-content:center;align-items:center;gap:14px;
+ background:linear-gradient(#0c3235e8,#092429f5),var(--riverArt) center/cover;
+ padding:clamp(16px,2vw,28px);color:var(--gold)
+}
+.storyArt{
+ width:100%;max-width:260px;background:#e7d7ad;outline:1px solid #d2b579;
+ outline-offset:4px;box-shadow:0 7px 20px #011415a6
+}
+.storyArt .standing,.storyArt .storySilk{width:100%;display:block;aspect-ratio:2/3;border-radius:0}
+.storyArt .storySilk{background-size:cover;background-position:center}
+.storyName{display:flex;align-items:center;justify-content:center;gap:.75rem}
+.storyName b{font:700 clamp(23px,2.2vw,30px) var(--kai);letter-spacing:.1em}
+.storyName small{
+ font:700 .95rem/1.1 var(--song);color:#ffe7bb;background:#962d22;padding:.23em .4em;
+ border:1px solid #d4986b;box-shadow:inset 0 0 0 2px #832f25;border-radius:3px;letter-spacing:.08em
+}
+.storyPaper{
+ display:flex;flex-direction:column;gap:1rem;padding:clamp(18px,2.5vw,38px) clamp(22px,3.3vw,48px);
+ background:linear-gradient(90deg,#9881542b,transparent 6%),linear-gradient(130deg,#f8f1dc,#e9e0c7);
+ outline:1px solid #baa779;outline-offset:-8px
+}
+.storyPaper nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
+.storyPaper nav button{
+ display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:.2em .48em;
+ min-height:48px;padding:.4rem .12rem;border-block:1px solid #aa9465;
+ color:#155050;font:700 1rem/1.3 var(--song)
+}
+.storyPaper button:focus-visible{outline-color:#9b502b}
+.storyPaper nav small{font-weight:400;font-family:var(--kai)}
+.storyPaper nav button[aria-current]{background:#174b48;color:#fff3cc;border-color:#174b48}
+.storyPaper nav button:disabled{color:#75694f;opacity:1}
+.storyPaper nav button span{font:400 .78rem system-ui;color:#705e44}
+.storyPaper article{margin:auto 0;padding:.5em 0;line-break:strict}
+.storyPaper h3{
+ display:flex;align-items:center;gap:.62em;color:#803722;margin-bottom:.63em;
+ letter-spacing:.08em;font:700 clamp(25px,2.2vw,34px)/1.25 var(--song);outline:none
+}
+.storyPaper h3:after{content:'';flex:1;height:1px;background:linear-gradient(90deg,#ae9565a8,transparent)}
+.storyPaper article p{font:500 clamp(17px,1.3vw,21px)/1.92 var(--song);text-indent:2em;color:#1c3533}
+.storyPaper article p+p{margin-top:.6em}
+.storyPaper footer{display:flex;justify-content:space-between;align-items:center;gap:.85rem;padding-top:1rem;border-top:1px solid #a48a5480}
+.storyPaper footer p{font-size:.94rem;color:#615137;line-height:1.65}
+.storyNext{font-weight:600;min-height:40px;padding:.72em 1.1em;flex-shrink:0;color:#fff3cc;background:#174b48;border-radius:4px}
+@media(max-width:740px){
+ .storyBar{padding:6px 12px}
+ .storySpread{grid-template-columns:minmax(0,1fr)}
+ .storySpread aside{flex-direction:row;padding:14px;gap:24px}
+ .storyArt{width:clamp(78px,15vw,100px)}
+ .storyName{flex-direction:column;gap:.45rem}
+ .storyName b{font-size:2rem}
+ .storyPaper{padding:20px 22px;gap:10px}
+ .storyPaper article p{line-height:1.75}
+ .storyPaper nav button{font-size:1.02rem;flex-direction:column}
+ .storyPaper nav small{display:none}
+}
+@media(max-width:500px){
+ .storyPaper footer{flex-direction:column;gap:10px;align-items:stretch}
+ .storyBar b{font-size:.94rem;letter-spacing:0}
+ .storyReturn{padding:.5em}
+ .storyPaper article p{font-size:16px}
+ .storyPaper h3{font-size:23px}
+ .heroPage .storyEntry{gap:.58em;padding:.52rem .7rem}
+ .storyEntry b{letter-spacing:.06em}
+}
+@media(max-width:360px){
+ .storyBar span,.storyMarks i{display:none}
+ .storyPaper{padding:18px}
+}
+@media(max-height:510px) and (min-width:600px){
+ .storySpread{grid-template-columns:25% minmax(0,1fr)}
+ .storySpread aside{flex-direction:column;padding:16px}
+ .storyArt{width:100%;max-width:170px}
+ .storyName{flex-direction:column}
+ .storyBar{padding-block:4px}
+ .storyPaper{padding:18px 24px}
+ .storyPaper article p{line-height:1.68}
+ .storyPaper footer{padding-top:.6rem}
+}

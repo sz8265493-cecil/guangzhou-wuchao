@@ -1,0 +1,25 @@
+.rankRibbon{display:flex;align-items:center;gap:.48em}.rankRibbon .clueTab+.clueTab{border-left:1px solid #b99963;padding-left:.72em}
+.yearBeat,.annualIntro{background:#eccf981a;border-left:3px solid #cc9552;margin:12px 0;padding:12px 16px;text-align:left}
+.yearBeat p,.annualIntro p{margin:.4em 0 0;line-height:1.7}
+.annualBook{width:min(900px,95vw);text-align:left}
+.annualRows{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}
+.annualRows article{border:1px solid #ac956665;padding:14px 16px;border-radius:6px;background:#b6966510}
+.annualRows article div{display:flex;flex-wrap:wrap;gap:5px}.annualRows button{padding:.6em .8em}.annualRows small{color:#c99d61}
+.annualRows p{font:1.02rem/1.64 var(--song);margin:.45em 0 1em}.annualRows h3{font:700 1.22rem var(--song);margin:.3em 0}
+@media(max-width:680px){.annualRows{grid-template-columns:1fr}.rankRibbon{font-size:11px!important;gap:.25em}}
+.face.foePortrait.tidefaces{background-image:url('@series/tidefaces');background-position:var(--pos);background-size:400% 400%;background-repeat:no-repeat;scale:1}
+.face.foePortrait{position:relative;box-shadow:0 0 0 2px var(--enemy-ink),0 1px 5px #130e0cbb;border-radius:50%;flex:none}
+.foePortrait .kindMark{position:absolute;bottom:-7%;right:-10%;border:1px solid #161319;color:#111820;background:var(--enemy-ink);padding:1px 3px;line-height:1.15;font:800 11px/1.2 var(--kai);border-radius:3px}
+.foePortrait.shade .kindMark{border-radius:50%}.foePortrait.wild .kindMark{border-radius:7px 0}
+#board .foePortrait .kindMark{display:none}
+#board .token.enemy{border-color:var(--enemy-ink);background:#210e13}
+#board .token.enemy .foePortrait{box-shadow:inset 0 0 0 1.5px #341211}
+#board .enemy .who{color:#15151d;border-color:#211b15;background:var(--enemy-ink);font-weight:900;border-radius:16%;text-shadow:none}
+#board .enemy:has(.shade) .who{border-radius:50%}
+#board .enemy:has(.wild) .who{border-radius:50% 0}
+#board .token.enemy[data-next=true]{z-index:5;outline:solid .45cqw #fff5cd;outline-offset:.32cqw;box-shadow:0 0 2cqw 1cqw var(--enemy-ink)}
+.turnLine .rival{border-bottom:3px solid var(--enemy-ink)}.turnCard.opponent{border-left:4px solid var(--enemy-ink);gap:10px}.turnCard.opponent .face{width:35px;height:35px}
+.startnote.groupToast{display:flex;gap:16px;align-items:center;justify-content:center;text-align:left;border-bottom:3px solid var(--enemy-ink)}
+.groupToast .face{width:54px;height:54px}.groupToast small{font-size:.7em}
+.annualBook .brass{border-color:#dba958;background:#e7c174;color:#202725}
+

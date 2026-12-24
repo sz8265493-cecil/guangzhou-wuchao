@@ -1,0 +1,37 @@
+.dialog.crossIntro{display:block;padding:0;width:min(700px,94vw);border:1px solid #e7cb8d;border-radius:8px;background:#f2ecd8;color:#163b3b;max-height:94dvh;overflow:auto;box-shadow:0 22px 86px #001d21a6}
+.crossIntro>h2{display:none}
+.crossCover{height:clamp(164px,32vh,326px);background:linear-gradient(90deg,#071d23ee 0%,#09252b6b 55%,transparent),linear-gradient(0deg,#092027a1,transparent 62%),url(@series/wreck) center 46% / cover;display:grid;align-content:end;padding:clamp(20px,4vh,40px);color:#f7edcf}
+.crossCover small,.crossBy span{letter-spacing:.12em;font-size:.84rem}
+.crossCover small{color:#f4d39c}
+.crossCover h3{font:500 clamp(2.7rem,7.5vh,5.4rem)/1.25 var(--song);color:#fff4d7;margin:.15em 0;letter-spacing:.12em}
+.crossCover p{font:500 clamp(1.1rem,2.6vh,1.48rem)/1.35 var(--song);margin:0;color:#fff7e0}
+.crossCopy{padding:22px clamp(16px,4vh,40px) 16px}
+.crossCopy>p,.crossCopy details p{font:500 1.09rem/1.77 var(--song);margin:12px 0 17px;color:#2b3a37}
+.crossBy,.crossAside{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px}
+.crossBy b{letter-spacing:.08em;color:#874124}
+.crossChoices{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.crossChoices button{display:grid;justify-items:start;text-align:left;gap:5px;border-radius:4px;padding:15px 18px}
+.crossChoices strong{font:700 1.28rem/1.35 var(--song)}
+.crossTry{background:#143f40;color:#fff1cc}
+.crossPlay{background:#e6dac0;color:#69351f;border:1px solid #b79b6e}
+.crossAside{margin:18px 0 12px;color:#4e5f5a}
+.crossLink{font-size:.94rem;text-decoration:underline;text-underline-offset:4px;color:#874020}
+.crossCopy details{margin-top:10px;border-top:1px solid #bdb8a7;padding:13px 0 0}
+.crossCopy summary{cursor:pointer;font-weight:bold;font-size:.93rem}
+.crossExit{display:block;margin:8px 0 0 auto;padding:5px}
+.crossRoot,.crossHold,.crossAction{border:1px solid #c9ae78;background:#143c3c;color:#fce4ae;font-weight:650;border-radius:5px;padding:.5em .84em}
+.crossRoot{padding:.65em .9em;background:#102e31f5}
+.crossHold{white-space:nowrap;color:#9df0d5;border-color:#79b7a6;min-width:5.6em}
+.crossHold small{border:1px solid;padding:0 .25em;border-radius:3px}
+.crossLine,.crossTip,.crossEcho{display:block;text-align:left;border-left:3px solid #c8ac7d;padding:.55em .8em;line-height:1.55;background:#17393c;color:#f0e2bd;font-size:.92rem}
+.crossLine p{margin:4px 0;font-size:1rem;color:#fff0d3}
+.crossEcho b,.crossLine b{color:#86e0c4}
+.crossEcho{margin:.55em 0 0;width:100%;font-size:.88rem}
+.crossWindow{display:grid;gap:10px;align-content:start;padding:15px;background:#102f32;border:1px solid #b09a6d;border-radius:6px}
+.crossWindow p,.crossWindow h2{margin:0;line-height:1.5}
+.crossWindow small{color:#edcb92}
+.crossWindow .crossAction{text-align:left;min-height:43px;color:#fff4de}
+.crossWindow .take,.crossWindow .give{background:#d8ba83;color:#122d2c}
+.crossWindow .swap{background:#2e665c}
+@media(max-width:700px){.crossChoices button{padding:11px}.crossChoices small{line-height:1.45}.crossCopy{padding:14px}.crossRoot{font-size:.83rem;padding:.5em}.crossHold{padding:.35em}.crossCopy>p{font-size:1rem}.crossBy span{letter-spacing:0}.crossAside{margin:10px 0}.crossCover{height:170px}}
+

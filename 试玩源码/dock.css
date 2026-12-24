@@ -1,0 +1,173 @@
+:root{--riverArt:url(@lingnan);--gateArt:url(@rivergate);--porcelain:#eee7d2;--ink:#143e40;--silk:#d9bc81}
+#atlas[data-year] .panorama{filter:none;background-position:50% 50%}
+#field.autumn:before,#field.summer:before,#field.winter:before{filter:none}
+#dust{display:none}
+.shade{background:linear-gradient(180deg,#0c22297a,transparent 29%,transparent 62%,#04191de8 97%),linear-gradient(120deg,#0522257d,transparent 31%)}
+#atlas #quay{top:16%;right:3.3%;gap:0;background:#082a2cf2;box-shadow:0 5px 16px #07191652;border:1px solid #dcbe80;border-radius:6px;padding:5px 0}
+#quay .dockbtn{display:flex;align-items:center;justify-content:center;gap:.45em;background:none;box-shadow:none;color:#fbe7bc;border:0;border-radius:0;padding:.52em .93em;letter-spacing:.06em;font-size:1.03rem}
+#quay .dockbtn+.dockbtn{border-left:1px solid #cfb78655}
+#quay .dockbtn:hover{background:#27514f}
+#quay .dockbtn .icon{width:1.34em;height:1.34em}
+#atlas #years{translate:-43% 0}
+#atlas .pin .label{max-width:none;background:#0a272af2;color:#fff1d1}
+.dialog.chapterLeaf{width:min(720px,95vw);gap:0;padding:0;background:var(--porcelain);color:var(--ink);border:1px solid #f7dfab;outline:1px solid #aa915c;outline-offset:-7px;overscroll-behavior:contain}
+.chapterLeaf>h2{display:none}.chapterLeaf .close{z-index:2;background:#0e292edb;color:white}
+.readingHead{padding:clamp(48px,10vh,105px) 7% 22px;background:linear-gradient(0deg,#06292bf7,#052d34a1 45%,#133a3d0a),var(--riverArt) center 57%/cover;color:#fff1cf;display:grid;gap:8px}
+.readingHead strong{font:700 clamp(27px,3.1vw,44px)/1.3 var(--song);letter-spacing:.065em}
+.readingHead small{color:#ffe9b6;letter-spacing:.14em;font-size:1rem}
+.readingText{padding:24px 7% 16px;display:grid;gap:.65em;font:500 clamp(17px,1.32vw,22px)/1.8 var(--kai);color:#163738}
+.readingText p:first-child:first-letter{color:#934327;font-size:1.35em;line-height:1}
+.orderSlip{display:flex;align-items:center;gap:18px;padding:15px 18px;margin:0 7%;background:#d8d7bd8c;border-left:3px solid #905536;line-height:1.65}.orderSlip b{color:#903f28;flex-shrink:0}
+.briefRules{margin:14px 7%;line-height:1.67}.briefRules summary,.heroPage summary{cursor:pointer;color:inherit;font-weight:600}
+.readNav{display:flex;justify-content:flex-end;gap:12px;padding:14px 7% 22px;border-top:1px solid #a5906459;position:sticky;bottom:0;background:var(--porcelain)}
+.readNav .mutebtn{color:var(--ink);border-color:#a49e85;background:none}.readNav .mainbtn{background:#104644;color:#ffebbb;border:1px solid #916f32;text-shadow:none}
+.dialog.dockRoom{width:min(860px,95vw);gap:16px;display:flex;flex-direction:column;background:linear-gradient(145deg,#183f3f,#082529 72%);padding:26px 36px 30px;overscroll-behavior:contain}
+.dockRoom>*{flex-shrink:0}.dockRoom h2{font:700 1.8rem var(--song);letter-spacing:.13em;text-align:left}
+.caption,.dockRoom p,.dockRoom small{font-size:.96rem;color:#d3ded1;line-height:1.58}
+.dockRoom b,.dockRoom h3{color:#f6e5bc}
+.slipTabs,.kitSlots,.denoms,.charStats{display:flex;align-items:stretch;gap:6px}
+.slipTabs button,.kitSlots button,.denoms div{flex:1;padding:10px 4px;display:grid;place-items:center;gap:4px;background:#0217195e;border:1px solid #73969160;border-radius:4px;color:#d7e6da}
+.slipTabs .selTab,.kitSlots button.current,.crewPick.current{background:#27625c;color:#fff0c3;border-color:#dcb878}
+.stockGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.goodsCard,.stockLine,.craftLine{display:flex;align-items:center;gap:14px;padding:14px 0;border-bottom:1px solid #9fcabc42}
+.goodsCard{border:1px solid #7ca69363;background:#08262880;padding:18px;display:grid;grid-template-columns:auto 1fr;align-items:start}
+.goodsCard h3{font-size:1.25rem;letter-spacing:.08em}
+.goodsCard p{margin:.45em 0}.goodsCard small,.stockLine small,.traitBody b{color:#a6d7c6}
+.itemSeal{flex-shrink:0;width:42px;height:46px;display:grid;place-items:center;background:#0b292d;border:1px solid #be9a62;outline:1px solid #b6986a6b;outline-offset:-5px;color:#e0c188;font:700 1.4rem var(--kai);border-radius:3px}
+.payRow,.inlineBtns,.miniOwners{display:flex;gap:7px;align-items:center;flex-wrap:wrap}
+.payRow{grid-column:2;align-self:end}
+.dockRoom .mutebtn,.brass,.readNav button{min-height:40px;padding:8px 16px;border-radius:4px;font-size:1rem}
+.brass{background:linear-gradient(125deg,#f3dba2,#dbb574);color:#142d2c;font-weight:650}
+.stockLine>div:first-of-type{flex:1}.stockLine .inlineBtns{max-width:42%}
+.stockLine p{margin:.25em 0}
+.miniOwner .face{width:37px;height:37px}.craftLine{justify-content:space-between}.denoms strong{font-size:1.5rem;color:#ffe2a3}.bookLines p{border-top:1px solid #a2c0af44;padding:10px}
+.dialog.bioRoom{width:min(1000px,96vw)}.bioGrid{display:grid;grid-template-columns:155px 1fr;gap:28px;align-items:start}
+.crewBook{display:grid;gap:4px}.crewPick{display:flex;align-items:center;gap:12px;padding:6px 9px;border:1px solid transparent;border-radius:4px;text-align:left}
+.crewPick .face{width:38px;height:38px}.crewPick:hover{background:#254d4a}
+.heroPage{display:grid;gap:12px;min-width:0}
+.profilePaint{display:flex;gap:18px;align-items:center}.profilePaint .face{width:110px;height:110px;border:2px solid var(--silk);border-radius:6px}.profilePaint h3{font-size:1.7rem;margin:.22em 0}
+.charStats{padding:10px 0;border-block:1px solid #d4d6ad45}
+.charStats span{flex:1;text-align:center;color:#cfdbd1;font-size:.92rem}.charStats b{font-size:1.25em;margin-left:.5em}
+.kitSlots button{padding:.6em}.heroPage .stockLine{padding:6px 0 14px}.heroPage small{font-size:.9rem}
+#toast{z-index:50;pointer-events:none}
+@media(max-width:1050px){#atlas #quay{top:17%}#quay .dockbtn{padding:7px 10px;font-size:14px}#atlas #years{translate:-47% 0}.bioGrid{grid-template-columns:130px 1fr;gap:14px}}
+@media(max-aspect-ratio:1/1){
+ #atlas #quay{top:auto;bottom:27%;right:4%;left:4%;justify-content:space-around}
+ #atlas #years{translate:0}
+ #quay .dockbtn{padding:6px 3px;flex:1;gap:.25em;font-size:13px}
+ #atlas .pin .label{font-size:12px}
+ #atlas .panorama{background-position:60% 50%}
+}
+@media(max-width:720px){
+ .dialog.dockRoom{padding:22px 18px;gap:12px}
+ .bioGrid,.stockGrid{grid-template-columns:1fr}
+ .crewBook{display:flex;overflow:auto;padding-bottom:5px}
+ .crewPick{flex-direction:column;gap:4px;white-space:nowrap;font-size:13px}
+ .profilePaint .face{height:76px;width:76px}.profilePaint{gap:11px}
+ .stockLine{flex-wrap:wrap;gap:9px}.stockLine>div:first-of-type{flex:1;min-width:60%}
+ .stockLine .inlineBtns{max-width:100%;justify-content:flex-end;width:100%}
+ .craftLine{align-items:start;flex-direction:column}
+ .charStats b{display:block;margin:4px 0 0}
+ .readNav{padding:12px 14px 18px;gap:5px;justify-content:space-evenly}
+ .readNav button,.dockRoom .mutebtn,.brass{font-size:14px;padding:9px;min-width:0}
+ .readingText{font-size:16px;line-height:1.65;padding:16px 6%}
+ .orderSlip{gap:10px;margin:0 6%;padding:9px 12px}
+ .readingHead{padding:48px 6% 15px}
+ .readingHead small{font-size:12px}
+ .denoms{font-size:12px}.denoms strong{font-size:1.2rem}
+ .heroPage .lvtrack{gap:1px}.kitSlots button{font-size:.94rem;padding:6px 0}
+}
+@media(max-height:540px) and (min-aspect-ratio:1/1){
+ #atlas #quay{top:16%}#quay .dockbtn{padding:3px 6px;font-size:12px}
+ #quay .icon{display:none}.readingHead{padding-top:20px}.chapterLeaf .readNav{position:static}
+}
+.readNav button{flex:0 1 auto;min-width:110px}.readNav .mainbtn{min-width:158px}
+.bioGrid,.heroPage{min-width:0;grid-template-columns:minmax(0,1fr)}
+.bioGrid{grid-template-columns:155px minmax(0,1fr)}
+.crewBook{position:sticky;top:0;background:#153a3b;z-index:2}
+.dockRoom .close{z-index:5}
+.dockRoom .stockLine .mutebtn{flex:0 1 auto}
+#atlas .pin .label{white-space:nowrap}
+@media(max-width:720px){
+ .bioGrid{grid-template-columns:minmax(0,1fr)}
+ .readNav button,.readNav .mainbtn{min-width:0;flex:auto}
+ .bioRoom .crewBook{position:static;min-width:0}
+ .dialog.dockRoom{width:calc(100vw - 30px)}
+ #atlas .pin .label{padding-left:9px;padding-right:9px;font-size:clamp(10px,3vw,13px)}
+ #atlas .pin[data-act="case:18"] .label{translate:-12px 0}
+}
+
+.chapterLeaf.atGate .readingHead{background:linear-gradient(0deg,#06282bfd,#05252a52 72%,transparent),var(--gateArt) center 11%/cover}
+.bioRoom .crewPick:focus-visible{outline-offset:-3px}
+.crewPick.current span:last-child{color:#ffe5ad}
+.dockRoom .miniOwner .face{display:block}
+.dockRoom .miniOwners{max-width:35%;justify-content:flex-end}
+.dockRoom .stockLine>div:first-of-type{min-width:0}
+@media(max-width:720px){
+ .dockRoom .miniOwners{max-width:100%;width:100%;padding-left:43px}
+ .crewBook{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}
+ .crewPick{padding:5px 1px;letter-spacing:0;font-size:12px}
+ .crewPick .face{width:32px;height:32px}
+}
+.bioRoom .wide{background:#193f41}.bioRoom .dockReturn{position:sticky;top:0;z-index:4;background:#11393a;border:1px solid #827457}.bioRoom .close{position:absolute}
+/* 珠江 · 插图册 */
+:root{--bodyPlate:url(@series/full);--shouchaoPlate:url(@series/shouchao);--guestPlate:url(@series/strays);--stormPlate:url(@series/wreck)}
+.shipwreck .readingHead{background-image:linear-gradient(0deg,#082129ed,transparent 75%),var(--stormPlate);background-size:cover;background-position:center;min-height:clamp(164px,32vh,290px);align-content:end;padding-top:30px}
+.shipwreck .readingHead small{text-shadow:1px 1px 3px #000}
+.shipwreck .readingText p{text-indent:1.7em}.shipwreck .readingText p:first-child{text-indent:0}
+.chapterLeaf .rosterLine,.chapterLeaf .school{margin:14px 7%;font-size:1rem;line-height:1.6}
+.rosterLine b,.school b{color:#87411d}.school p,.briefRules p{margin:.6em 0}.school summary{color:#126456}
+.chapterLeaf .school{border-block:1px solid #84593552;padding-block:.65em}
+.face.outsider{background-image:var(--guestPlate)!important;background-size:300% 200%!important;background-position:var(--pos)!important}
+.engrave{display:inline-block;width:56px;flex-shrink:0;aspect-ratio:1;background-size:400% 200%;background-position:var(--tile);border-radius:3px;box-shadow:0 0 0 1px #af8956,inset 0 0 9px #683c162d}
+.engrave.arms{background-image:url(@series/arms);aspect-ratio:1/2}.engrave.armor{background-image:url(@series/armor);aspect-ratio:1/2}
+.engrave.rare{background-image:url(@series/rare)}.engrave.trade{background-image:url(@series/trade)}
+.dialog.marketRoom{width:min(1060px,96vw)}.marketRoom .stockGrid{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.marketRoom .goodsCard{background:#f6eedf;color:#2e332b;border:2px solid #aa906b;outline:1px solid #96764370;outline-offset:-7px;padding:18px;grid-template-columns:1fr;grid-template-rows:142px 1fr auto;gap:9px;text-align:center}
+.goodsCard .engrave{height:100%;width:auto;justify-self:center;box-shadow:none;mix-blend-mode:multiply}
+.marketRoom .goodsCard h3{font:700 1.42rem var(--song);border-block:1px solid #86674178;padding:6px 0;margin-top:4px;letter-spacing:.14em}
+.marketRoom .goodsCard small{color:#764426}.marketRoom .goodsCard p{font-size:1rem;line-height:1.42}
+.marketRoom .payRow{grid-column:auto;justify-content:center}.goodsCard .brass,.marketRoom .goodsCard .mutebtn{background:#173e3c;color:#f6e8be}
+.stockLine .engrave{height:64px;width:auto}.paper .engrave{display:block;height:145px;width:auto;margin:0 auto 12px}
+.standing{background-image:var(--bodyPlate);background-size:300% 300%;aspect-ratio:2/3;display:block;border-radius:3px}
+.figureZoom{background:#021d1e;padding:4px;flex-shrink:0;border:1px solid #b79560;color:#f7dfb2}
+.figureZoom .standing{width:116px}.profilePaint .figureZoom small{display:block;margin-top:5px;font-size:.8rem}
+.dialog.folio{display:grid;justify-items:center;width:max-content;max-width:96vw;padding:16px;gap:12px}
+.folio .standing{width:min(80vw,44vh,430px)}.folio h2{margin:0;font-size:1.15rem}
+.heroPage .kitSlots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.heroPage .kitSlots small{font-size:.82rem}.kitSlots button b{font-size:1rem}
+.recruit[disabled]{opacity:.55;filter:grayscale(.8)}
+@media(max-width:880px){.marketRoom .stockGrid{grid-template-columns:repeat(2,minmax(0,1fr))}.profilePaint .face{width:64px;height:64px}.figureZoom .standing{width:90px}}
+@media(max-width:600px){
+.marketRoom .stockGrid{gap:9px}.marketRoom .goodsCard{padding:12px 8px;grid-template-rows:96px 1fr auto;gap:4px}
+.marketRoom .goodsCard h3{font-size:1rem;letter-spacing:.03em}.marketRoom .goodsCard p,.marketRoom .goodsCard small{font-size:.83rem}
+.marketRoom .goodsCard button{padding:5px;font-size:.84rem}
+.profilePaint{display:grid;grid-template-columns:100px minmax(0,1fr);gap:6px 14px}.profilePaint .figureZoom{grid-row:span 2}
+.profilePaint .face{width:44px;height:44px}.profilePaint h3{font-size:1.3rem}.profilePaint p{font-size:.9rem}
+.chapterLeaf .readNav{padding:10px 5%;gap:6px}.chapterLeaf .readNav button{min-width:0;padding:9px;flex:1;font-size:.96rem}
+.chapterLeaf .orderSlip{display:block}.orderSlip br{display:none}.orderSlip b{display:flex;gap:10px}.orderSlip b:before{content:'◆';padding-right:4px}
+.stockLine .engrave{height:44px}.stockLine{gap:8px}.stockLine .inlineBtns button{padding:7px 9px}
+}
+.dialog.marketRoom .goodsCard h3,.dialog.marketRoom .goodsCard p{color:#29281f;text-align:center;text-shadow:none}
+.dialog.marketRoom .goodsCard small{color:#6d3b1e}
+.engrave.arms{background-size:412% 200%}
+.engrave.arms[data-item=匕],.engrave.arms[data-item=桨]{background-position-x:64%}
+.engrave.arms[data-item=弓]{background-position-x:33%}
+.engrave.armor{background-size:400% 308%;background-position-y:9%;aspect-ratio:3/4}
+.folio .standing{flex-shrink:0}
+#panel .verbs{grid-template-columns:repeat(3,minmax(0,1fr))}
+#panel .verbs .job{grid-column:1/-1}
+#panel .stats{flex-wrap:wrap;gap:4px;font-size:.92rem}
+.strikeList{display:grid;gap:9px}
+.strikeOption{display:grid;align-items:center;grid-template-columns:56px 1fr auto;gap:12px;text-align:left;padding:12px;background:#173f3f;border:1px solid #719a88;border-radius:4px}
+.strikeOption:not(:disabled):hover{background:#225652;border-color:#f4cf8d}
+.strikeOption:disabled{opacity:.59}.strikeOption b,.strikeOption strong{color:#f8d594;font-size:1.12rem}
+.strikeOption small{display:block;color:#d9e8dc;margin-top:.28em;font-size:.91rem}
+.strikeOption .engrave,.fistMark{height:56px;width:auto;justify-self:center}
+.fistMark{display:grid;place-items:center;width:48px;color:#f5da9b;border:1px solid #b3a074;font:24px var(--kai)}
+@media(max-width:520px){.strikeOption{grid-template-columns:40px 1fr auto;gap:7px;padding:9px 6px}.strikeOption .engrave,.fistMark{height:40px;max-width:40px}.strikeOption strong{font-size:1rem}}
+
+/* 林守潮的全身与头像共用原画，方形头像保留龙角和下颌。 */
+.standing.shouchao,.face.shouchao{background-image:var(--shouchaoPlate);background-position:center top;background-repeat:no-repeat}
+.standing.shouchao{background-size:100% auto}
+.face.shouchao{background-size:200% auto;background-position:50% 0%}

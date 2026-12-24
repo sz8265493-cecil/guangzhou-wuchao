@@ -1,0 +1,83 @@
+#atlas #years button{padding:.42em clamp(6px,.94vw,19px);min-width:0;white-space:nowrap;justify-items:center}
+#atlas[data-page="prologue"] .panorama{background:linear-gradient(#0d293037,#08283455),var(--stormPlate) center 50%/cover}
+#atlas[data-page="tales"] .shade{background:#031e23b5}
+.taleShelf{position:absolute;pointer-events:auto;inset:24% 9% 16%;display:flex;flex-direction:column;overflow:auto;overscroll-behavior:contain;padding:.4em}
+.taleShelf header,.taleSheet header{display:flex;align-items:center;gap:1em;margin-bottom:1em}
+.taleShelf header{color:#f6dfb5;font-family:var(--song);text-shadow:0 1px 4px #000;align-items:baseline}
+.taleShelf h1{font-size:1.85rem;letter-spacing:.1em}
+.taleCards{display:grid;grid-template-columns:repeat(4,1fr);gap:1vw;flex:auto}
+.taleTile{display:flex;align-items:center;flex-direction:column;gap:.28em;background:linear-gradient(160deg,#183f40f7,#071e25f5);border:1px solid #ddbc8173;border-radius:5px;box-shadow:inset 0 0 0 3px #0b2429,inset 0 0 0 4px #deb67524;justify-content:center;padding:10px 4px}
+.taleTile b{font:700 1.28rem var(--song);letter-spacing:.12em}
+.taleTile small{color:#dfdac8;font-size:.94rem}
+.taleTile em{color:#e7c285;font-style:normal;font-size:.88rem}
+.taleTile .face,.taleSheet header .face{width:clamp(50px,9vh,124px);box-shadow:0 0 0 1px #f7d68c,0 0 0 4px #09242a;margin:.3em}
+.taleTile:hover,.taleTile:focus-visible{border-color:#f9dc96;background:#224548}
+.sealedTale em{color:#82dfcd}
+#pop .taleSheet .close{color:#143e40}#pop .dialog.taleSheet{width:min(730px,96vw);color:#183e3d;background:#f4efde;line-height:1.7}
+.taleSheet h2,.taleSheet h3{color:#853b28;font-family:var(--song)}
+.taleSheet article,.talePre,.talePrize,.pathNote{margin:12px 0;padding:14px 16px;background:#1748440c;border-left:3px solid #996030}
+.taleSheet .taleGoal,.taleSheet article p,.taleSheet>p{margin:10px 0}
+.taleSheet .taleGoal{font-size:.96em;border-top:1px solid #986a4736;padding-top:9px}
+.taleSheet .talePrize strong{color:#985331;font-size:.98em}
+.taleSheet .earned{background:#cde2cc;border-color:#257564}
+.taleSheet summary{cursor:pointer;font-size:.96em}
+.taleSheet button:not(.close){padding:9px 14px}
+.taleSheet .mutebtn,.pathNote .mutebtn{background:#164041;color:#fdf2ce}
+.chapterLeaf .pathNote{margin:10px 7%;line-height:1.7}
+.heroPage .pathNote{background:#17454a12;font-size:.94rem;padding:6px 10px}
+.pathNote button{margin-left:10px;padding:5px 8px}
+@media(max-width:1150px){#atlas #years button{padding:6px .5vw;font-size:14px}#atlas #years{gap:2px;translate:-45% 0}.taleShelf{inset:25% 5% 17%}}
+@media(max-aspect-ratio:1/1){
+ #atlas #years{left:2%;width:96%;translate:0;gap:0;top:12%}
+ #atlas #years button{padding:.55em 1px;font-size:clamp(11px,3vw,15px);letter-spacing:0}
+ #atlas #years button small{font-size:.88em}
+ #atlas[data-page=tales] #quay{top:20%;bottom:auto}
+ .taleShelf{inset:28% 3% 15%}.taleShelf header{gap:8px;flex-wrap:wrap;font-size:12px;margin-bottom:6px}.taleShelf h1{font-size:1.3rem}
+ .taleCards{grid-template-columns:repeat(2,1fr);gap:7px}
+ .taleTile{display:grid;grid-template-columns:auto 1fr;gap:2px 6px;text-align:left;padding:10px 7px}
+ .taleTile .face{grid-row:span 3;width:clamp(35px,11vw,66px)}.taleTile b{font-size:1.05rem}.taleTile small,.taleTile em{font-size:12px}
+ #atlas[data-page=tales] #voyage{display:flex;flex-direction:row;align-items:center;padding-bottom:2vh}#atlas[data-page=tales] #voyage .eyebrow{display:none}
+}
+@media(orientation:landscape) and (max-height:600px){
+ #atlas #years button{font-size:11px;padding:3px .5vw}
+ .taleShelf{inset:28% 4% 20%}.taleShelf header{display:none}.taleTile .face{width:33px}
+ .taleTile b,.taleTile em,.taleTile small{font-size:12px}.taleTile{padding:6px}
+}
+.huntView{background:url(@series/pursuit) center 28%/cover;border-radius:3px;height:clamp(152px,31vh,330px);margin-bottom:14px}
+.chapterLeaf.scene24 .readingHead{background:linear-gradient(transparent,#122520db),url(@series/tiger) center 39%/cover;padding-top:24vh}
+.chapterLeaf.scene25 .readingHead{background:linear-gradient(transparent,#112c2adb),url(@series/father) center 35%/cover;padding-top:24vh}
+.hikeList,.clueRibbon,.clueCard{display:flex;align-items:center;gap:10px}.hikeList{flex-wrap:wrap}
+.clueRibbon{position:absolute;left:4%;bottom:25%;padding:7px 14px;border:1px solid #b69966;color:#edd8a5;background:#092627f2;pointer-events:auto;border-radius:5px}
+.clueTab{color:#fff5d6;background:#22534d;padding:7px 11px;border-radius:3px}
+.clueCard{border-top:1px solid #a8774840;padding:14px 0;gap:16px}
+.clueCard .face{width:68px;flex:none;box-shadow:0 0 0 2px #bb995a}
+.clueCard b,.clueIntro h3{color:#853825}
+.clueCard button{flex:none}.clueCard small,.clueIntro small{color:#39614d}
+.clueFoot{padding-top:12px;display:grid;gap:9px}.clueIntro{padding:8px 0}
+@media(max-aspect-ratio:1/1){
+ .clueRibbon{left:50%;translate:-50% 0;white-space:nowrap;bottom:auto;top:20%;gap:5px;padding:4px 9px;font-size:12px}.clueTab{padding:5px 7px}
+ #atlas[data-year="1"] .pin.active>i,#atlas[data-year="3"] .pin.active>i{display:none}
+ .clueCard{display:grid;grid-template-columns:42px auto;gap:7px 11px;align-items:start}.clueCard .face{width:42px}.clueCard button{grid-column:2}.clueCard small{display:block}
+ #atlas[data-page=tales] #voyage button{white-space:nowrap}
+}
+.rankRibbon{position:absolute;right:4%;bottom:25%;border:1px solid #ab9568;border-radius:5px;pointer-events:auto;background:#092627ee;color:#eed9a5;padding:6px 10px}
+.clueAnswer{font-size:14px;line-height:1.7;margin:.45em 0}
+.dockRoom progress{width:100%;accent-color:#33756b}
+#atlas[data-year="1"] .pin .label{font-size:clamp(12px,1vw,18px)}
+@media(max-aspect-ratio:1/1){
+ .rankRibbon{bottom:auto;top:62%;right:50%;translate:50% 0;white-space:nowrap;font-size:12px;padding:1px 6px}
+ #atlas[data-year="1"] .pin .label,#atlas .pin .label{font-size:clamp(10px,2.8vw,15px);display:grid;justify-items:center;line-height:1.35;padding:3px 5px}
+ #atlas .pin .label em{margin:0}
+}
+.queueHint{font-size:12px;color:#dbccb1;margin:.4em 0;line-height:1.4}
+.turnCards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin:6px 0}
+.turnCard{display:flex;align-items:center;gap:5px;min-height:55px;text-align:left;background:linear-gradient(110deg,#184949,#0c2829);border:1px solid #60b9a78a;border-radius:5px;padding:4px 5px;color:#a9ebda;cursor:pointer}
+.turnCard.opponent{color:#ffba99;background:linear-gradient(110deg,#522925,#261d1b);border-color:#d6916f99}
+.turnCard strong{font-size:15px;color:inherit}.turnCard .face{width:31px;height:31px;flex:none}.turnCard span:last-child{min-width:0}
+.turnCard b,.turnCard small{display:block;font-size:12px;line-height:1.42}.turnCard small{color:#ddcead;font-size:10px}
+.turnCard:first-child{outline:2px solid #f2c576;outline-offset:0}.turnCard:hover{border-color:#ffe5a8}
+.orderIntent,.optTask,.winLine{font-size:13px;line-height:1.55;margin:5px 0}.orderIntent,.optTask{color:#ecd4ac}
+.optTask summary{cursor:pointer;font-weight:700}
+.bonusBox{background:#f0e0b6;color:#543b23;padding:12px 17px;margin:10px 0;border-left:4px solid #986334;font-size:15px;line-height:1.55}
+.bonusBox p{margin:4px 0}.bonusBox b{color:#72330f}
+@media(min-width:700px) and (max-aspect-ratio:1/1){.turnCards{grid-template-columns:repeat(3,minmax(0,1fr))}}

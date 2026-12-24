@@ -1,0 +1,53 @@
+.learnRow{display:block;line-height:1.65;margin:5px 0}.learnRow b{color:#f8d99a}.learnRow.waiting{color:#b3bfc2}.learnRow.waiting b{color:#c7baa3}
+.turnLine{font-size:12px;line-height:1.85;color:#bbbda8;padding:4px 2px;overflow-wrap:anywhere}.turnLine span{color:#83dac8;white-space:nowrap}.turnLine .rival{color:#ffa584}
+#board.coast{aspect-ratio:var(--shape);width:min(97cqw,var(--fit))}
+.coast .token{width:var(--piece)}.coast .token.tail{height:7%;font-size:1.38cqw}
+.coast .token .who{font-size:1.25cqw;height:1.9cqw;min-width:1.9cqw}
+.coast .badges,.coast .badgeText{font-size:1.32cqw}
+#field[data-kind="鳄"]:before{background:linear-gradient(105deg,#112e22bb,#006f7c33 58%,#0a1b24a8),url(@croc) center / cover}
+#field[data-kind="野"]:before,#field[data-kind="营"]:before{background:linear-gradient(#5a371c40,#66461349),url(@rivergate) center / cover}
+#field[data-kind="船"]:before{background:linear-gradient(#1e232694,#09373e88),url(@series/wreck) center/cover}
+#field[data-kind="林"]:before,#field[data-kind="溪"]:before,#field[data-kind="泉"]:before{background:linear-gradient(0deg,#20370f73,#12351869),url(@lingnan) center/cover}
+.fieldNote{color:#ffda92;font-size:14px;line-height:1.6;margin:9px 0}.fieldNote b{margin-right:9px}
+.fieldLabel{position:absolute;bottom:2px;right:5px;z-index:3;display:flex;align-items:center;gap:8px;font-size:12px;color:#f6d99a;background:#071d21de;padding:4px 9px;border-radius:4px}
+#field .fieldLabel button{padding:3px 7px;font-size:12px}
+#field[data-zoom=on]:has(.coast){overflow:auto;display:block}
+#field[data-zoom=on] #board.coast{width:max(148cqw,800px);max-width:none}
+#field[data-zoom=on] .fieldLabel{position:sticky;bottom:0;left:0;width:max-content;margin-left:auto}
+.coast .hex.blocked{fill:#17221bd9}.coast .hex.hazard{stroke:#e0af71}
+.coast .coord{font-size:15px}.coast .pt{font-size:19px}
+@media(max-width:700px){.fieldLabel{font-size:10px;padding:2px 6px}.turnLine{font-size:11px}.coast .coord{font-size:19px}.coast .pt{font-size:21px}.coast .token .who{font-size:1.55cqw}}
+.chapterLeaf .fieldNote{color:#244d46;margin:12px 7%;font-weight:500}.chapterLeaf .fieldNote b{color:#874526}
+.verbs .verb{padding-inline:3px;white-space:nowrap;gap:3px}
+.verbs .verb small{white-space:nowrap}
+.crew{grid-template-columns:repeat(auto-fit,minmax(55px,1fr))}
+.paper .learnRow,.paper .learnRow b{color:inherit}
+
+#field[data-kind="闸"]:before{background:linear-gradient(90deg,#18232459,#071e22a6),url(@stonecourt) left center/cover}
+.sluice{position:absolute;inset:0;overflow:hidden;pointer-events:none;border-radius:7px}
+.tidePage{position:absolute;top:0;bottom:0;width:100%;background:linear-gradient(90deg,transparent 0%,#00505c48 46%,#07333a 50%),url(@series/gatehouse) left 47% / 50% auto no-repeat,#083337;mask-image:linear-gradient(90deg,transparent,#000 8%);transition:left .85s ease}
+#board.river .hex:not(.allowed,.danger,.current,.blocked){fill:#061e2920;stroke:#e2dfbd65}
+#board.river .hex.danger{fill:#db482854;stroke:#ffb292;stroke-width:4}
+#board .map .riverMark{fill:#fff8db;font-size:18px;font-weight:bold;paint-order:stroke;stroke:#321c16;stroke-width:6px}
+#board .map .pointLabel{font-size:19px;stroke-width:5px}
+.surge h3{display:flex;justify-content:space-between;align-items:center}.surge h3 b{color:#ffc2a3;font-size:15px}
+.tideHp{height:7px;background:#291a15;border-radius:4px;overflow:hidden;margin:6px 0 10px}.tideHp i{display:block;height:100%;background:linear-gradient(90deg,#ab4336,#ee9163)}
+.riverRoute{display:flex;gap:5px}.riverRoute b{font-size:13px;color:#ecd9b4;background:#173c43;flex:1;text-align:center;border-radius:3px;padding:4px 0}
+.riverRoute .here{color:#161e1e;background:#f5cb78}.riverRoute .past{opacity:.5}.riverRoute .gate{background:#843e35;color:white}
+.surge p{margin:5px 0;font-size:14px}.surge small{color:#adcecd;line-height:1.4}
+@media(prefers-reduced-motion:reduce){.tidePage{transition:none}}
+#field[data-kind="岸"]:before{background:linear-gradient(100deg,#05283a35,#172b2d90),url(@series/wreck) center / cover}
+.token.adrift .face{transform:rotate(-67deg);border-color:#90e5ee}
+.token.adrift .badges .wetBadge{background:#063b54;color:#c1fbff;white-space:nowrap;border:1px solid #82d9ef}
+.face.patrol,.face.levy,.face.watch{display:block;flex:none;scale:1;background-image:url(@series/patrol);background-size:300% 300%;background-position:var(--pos);background-repeat:no-repeat}
+.face.levy{background-image:url(@series/levy)}
+.face.watch{background-image:url(@series/watch);background-size:400% 400%}
+.watchList summary{line-height:1.65}
+.watchEntry{display:grid;grid-template-columns:48px minmax(0,1fr);gap:12px;border-top:1px solid #90704a5c;padding:12px 0}
+.watchEntry p,.foelist .watchTip{margin:.25em 0;line-height:1.56}
+.watchEntry .face{width:48px;height:48px;border-radius:50%;border:1px solid #a7794d}
+.watchTip,.foelist .watchTip{color:#ffda95;font-size:.94em}
+.watchEntry .watchTip{color:#83602e}
+.badges .spotted{background:#802917;color:#fff3ce;border:1px solid #fca370;white-space:nowrap}
+
+.shoreCrossing{text-anchor:middle;font:bold 16px system-ui;fill:#ffe5ac;paint-order:stroke;stroke:#44301e;stroke-width:4px;pointer-events:none}

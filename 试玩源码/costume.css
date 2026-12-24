@@ -1,0 +1,41 @@
+:root{
+ --coat-shen:url('@series/mini-siblings-even');
+}
+.painted.siblings,.paintGroup.siblings{--sheet:var(--coat-shen)}
+.painted.river,.paintGroup.river{--sheet:url('@series/mini-river')}
+.painted.fars,.paintGroup.fars{--sheet:url('@series/mini-fars')}
+.painted.aider,.paintGroup.aider{--sheet:url('@series/mini-aider')}
+.painted.ritual,.paintGroup.ritual{--sheet:url('@series/mini-ritual')}
+.painted.silk,.paintGroup.silk{--sheet:url('@series/mini-silk')}
+.painted.craft,.paintGroup.craft{--sheet:url('@series/mini-craft')}
+.face[data-pic="0"],.face[data-pic="1"]{scale:1;background-image:var(--coat-shen);background-size:652% auto;background-position:73.5% 14.6%}
+.face[data-pic="1"]{background-position:25.4% 13%}
+.standing.painted,.storyArt .standing.painted,.paintGroup{background-color:#fae7d2;background-image:var(--sheet);background-repeat:no-repeat;display:block;position:relative}
+.standing.painted,.storyArt .standing.painted{background-size:0 0;aspect-ratio:var(--cut-w)/var(--cut-h);border-radius:3px;overflow:hidden}
+.standing.painted::before{content:'';position:absolute;inset:0;background:var(--sheet) var(--pan) center / var(--zoom) 100% no-repeat}
+.profilePaint .figureZoom .standing.painted{width:68px;margin:auto}
+.storyArt .standing.painted{width:56%;margin:auto}
+.storyArt:has(.painted){background:#fae7d2;align-content:center}
+.dialog.paintFolio{width:min(810px,95vw);padding:16px;max-height:94dvh;overflow:auto}
+.paintLayout{display:flex;width:100%;align-items:center;justify-content:space-evenly;gap:18px}
+.paintFolio .paintLayout .standing,.paintGroup{height:min(70dvh,590px);width:auto;max-width:46%;flex-shrink:0}
+.paintGroup{background-size:contain;background-position:center;background-color:#302b30}
+.paintFolio .paintLayout .standing.painted,.paintFolio .paintLayout .paintGroup{height:auto;width:min(46%,calc(66dvh * var(--cut-w,1) / var(--cut-h,1)));max-width:46%}
+.paintFolio .paintCopy{flex:1;background:#fbefd8;color:#392c21;text-align:left;padding:20px;max-width:396px;border-radius:4px}
+.paintFolio .paintCopy h3{font:700 1.35rem var(--song);color:#742e20;letter-spacing:0;margin:8px 0}
+.paintCopy>small{color:#755836;font-size:.83rem;letter-spacing:.09em}
+.paintCopy p{line-height:1.72;font-size:1rem;margin:13px 0;color:#392c21}
+.paintActions{display:flex;gap:5px;flex-wrap:wrap}
+.paintActions button{flex:1 0 auto;font-size:.9rem;padding:10px 7px}
+.paintPalette{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-block:18px}
+.paintPalette span{display:grid;grid-template-columns:31px auto;align-items:center;column-gap:8px;font-size:.91rem}
+.paintPalette i{grid-row:span 2;display:block;width:31px;height:31px;border-radius:50%;border:1px solid #59340e33}
+.paintPalette small{font:11px monospace;color:#785b43}
+@media(max-width:670px){
+ .dialog.paintFolio{padding:10px;gap:8px}
+ .paintLayout{flex-direction:column;gap:8px}
+ .paintFolio .paintLayout .standing.painted,.paintFolio .paintLayout .paintGroup{width:min(100%,calc(47dvh * var(--cut-w,1) / var(--cut-h,1)));max-width:100%}
+ .paintFolio .paintCopy{width:100%;max-width:none;padding:12px}
+ .paintCopy p,.paintPalette{margin:8px 0}.paintCopy p{font-size:.93rem}
+ .profilePaint .figureZoom .standing.painted{width:55px}
+}

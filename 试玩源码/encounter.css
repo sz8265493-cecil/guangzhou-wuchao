@@ -1,0 +1,71 @@
+/* 教学沙盘。所有外观仅作用于这一张弹窗。 */
+#pop .dialog.encLesson{width:min(96vw,1030px);max-height:94dvh;padding:clamp(17px,2vw,30px);gap:11px;grid-template-columns:minmax(0,1fr);background:linear-gradient(125deg,#183e41,#09232a 72%);color:#f3e7cb;align-content:start}
+#pop .encLesson h2{font:700 clamp(1.35rem,2.1vw,1.75rem)/1.2 var(--song);letter-spacing:.12em}
+#pop .encLesson .encHead{font-size:.93rem;color:#c8d8ce;display:flex;justify-content:space-between;gap:8px;align-items:center;flex-wrap:wrap;padding-bottom:8px;border-bottom:1px solid #d0aa664f}
+#pop .encLesson .encHead span:first-child{color:#dfbe81}
+#pop .encLesson .encLayout{display:grid;grid-template-columns:minmax(0,1.13fr) minmax(0,1fr);gap:clamp(16px,2.3vw,35px);align-items:center;min-width:0}
+#pop .encLesson .encMap{min-width:0;background:linear-gradient(#0a2428,#081e22);border:1px solid #be9d625d;padding:8px 10px 12px;border-radius:3px}
+#pop .encLesson .encCards{display:flex;align-items:center;justify-content:space-around;color:#a0b8b4;font-size:.92rem;white-space:nowrap;gap:4px}
+#pop .encLesson .encCards span{flex:1 1 auto;text-align:center;border:1px solid transparent;padding:5px 1px}
+#pop .encLesson .encCards span.active{color:#f7d79c;background:#9f67372b;border-color:#dca85280;border-radius:2px}
+#pop .encLesson .encChart{position:relative;margin:5px auto;width:100%;max-width:min(100%,68vh);aspect-ratio:626/466;container-type:inline-size}
+#pop .encLesson .encChart svg{display:block;width:100%;height:auto;font:600 17px system-ui,sans-serif;text-anchor:middle;overflow:visible}
+#pop .encLesson .encPin,#pop .encLesson .encAim{display:block;position:absolute;width:8.55%;aspect-ratio:1;transform:translate(-50%,-57%);--ink:#90f2de;--paper:#103b3f;z-index:1}
+#pop .encLesson .encPin .face{width:100%;height:auto;aspect-ratio:1;display:block;border-radius:50%;box-shadow:0 3px 6px #001923b0;border:2px solid var(--ink);background-color:#263b39}
+#pop .encLesson .encPin b{display:block;position:absolute;left:50%;top:79%;transform:translateX(-50%);border:1px solid var(--ink);background:var(--paper);color:var(--ink);font:700 clamp(10px,2.95cqw,13px)/1.17 system-ui,sans-serif;white-space:nowrap;letter-spacing:.01em;padding:0 .24em;border-radius:3px}
+#pop .encLesson .encPin i{position:absolute;right:-21%;top:-4%;font:800 clamp(10px,3.2cqw,14px)/1.4 var(--song);background:#ffdf90;color:#382415;min-width:1.37em;border-radius:45%;text-align:center;box-shadow:0 1px 4px #0a0e0f}
+#pop .encLesson .encFoe{--ink:#ff9979;--paper:#551e17}
+#pop .encLesson .encFoe .face{border-radius:18%}
+#pop .encLesson .encFoe.dim{opacity:.55;--ink:#d2d2c8;--paper:#25282b}
+#pop .encLesson .encFoe.marked .face,#pop .encLesson .encHome.carries .face{box-shadow:0 0 0 2px #ffda89,0 0 12px #ec991e}
+#pop .encLesson .encAim{z-index:3;transform:translate(-50%,-50%);width:10.5%}
+#pop .encLesson .encHot{width:100%;aspect-ratio:1;font:800 clamp(13px,4cqw,19px) system-ui;background:#f5d18e;border:2px solid #ffeabd;box-shadow:0 0 0 3px #bb772b99,0 0 12px #f2bb51;border-radius:50%;color:#342211}
+#pop .encLesson .encKey{display:flex;justify-content:space-around;gap:5px;flex-wrap:wrap;font-size:clamp(11px,.91vw,14px);color:#eed19a}
+#pop .encLesson .encKey span:first-child{color:#93ead9}
+#pop .encLesson .encKey span:nth-child(2){color:#ffa385}
+#pop .encLesson .encRight{display:grid;gap:10px;min-width:0}
+#pop .encLesson .encRight small{font-size:.87rem;color:var(--jade);letter-spacing:.08em}
+#pop .encLesson .encRight h3{font:700 clamp(1.28rem,1.95vw,1.72rem)/1.3 var(--song);letter-spacing:.02em;color:#f8d89f;margin:0}
+#pop .encLesson .encRight p{font-size:1.04rem;line-height:1.75;letter-spacing:.02em;margin:0}
+#pop .encLesson .encNote{font-size:.94rem;line-height:1.6;color:#d7dec6;background:#48685e35;border-left:2px solid #91b29b;padding:.52em .8em}
+#pop .encLesson .encSteps{display:grid;gap:5px;grid-template-columns:repeat(4,minmax(0,1fr))}
+#pop .encLesson .encStep{padding:.35em 0;display:grid;justify-content:center;gap:3px;border-radius:2px;border:1px solid #638381;background:#123138;color:#ebddd0;font-size:clamp(11px,.9vw,14px);font-variant-numeric:tabular-nums}
+#pop .encLesson .encStep b{color:#ffa388}
+#pop .encLesson .encStep.prize span{color:#ffdc8c}
+#pop .encLesson .encStep.next{opacity:.66}
+#pop .encLesson .encStep.sel{background:#63382d;border-color:#ffa780}
+#pop .encLesson .encRoll{display:flex;align-items:center;gap:4px;flex-wrap:wrap;font-size:.87rem;color:#d5ddd6;min-height:26px}
+#pop .encLesson .encRoll b{font:700 .9rem/1.85em system-ui;min-width:1.95em;text-align:center;color:#edc4b0;border:1px solid #a56f60;border-radius:4px}
+#pop .encLesson .encRoll b.ok{border-color:#73c6b6;color:#b5f7e4;background:#1d4b47}
+#pop .encLesson .encChoices{display:grid;gap:7px;margin-top:3px}
+#pop .encLesson .encAction,#pop .encLesson .encPlay,#pop .encLesson .encAlt{min-height:43px;padding:9px 12px;color:#2c2117;font:700 1.06rem/1.38 var(--song);border:1px solid #f3d299;border-radius:3px;background:linear-gradient(104deg,#d3a154,#f6d9a2 55%,#d4a155)}
+#pop .encLesson .encAlt{background:#103b40;color:#a9f0dc;border-color:#79c1ac}
+#pop .encLesson .encTrace{font-size:.9rem;color:#cedad1;border-block:1px solid #d0aa664f;padding:8px 0}
+#pop .encLesson .encTrace summary{cursor:pointer;color:#c5d5c8}
+#pop .encLesson .encTrace ol{padding:4px 0 0 24px;margin:0 0 .6em;line-height:1.67}
+#pop .encLesson .encTrace li::marker{color:#d6ad6f}
+#pop .encLesson .encNav{display:flex;align-items:center;gap:16px}
+#pop .encLesson .encPlay{margin-left:auto;font-size:1rem;min-height:38px;padding:.4em 1.1em}
+#pop .encLesson .encReturn{color:#c9d6d2;font-size:.96rem;min-height:38px;text-decoration:underline;text-decoration-color:#b1c9bd60;text-underline-offset:5px}
+@media(max-width:760px){
+ #pop .dialog.encLesson{padding:16px;width:calc(100vw - 26px);gap:8px}
+ #pop .encLesson .encLayout{grid-template-columns:minmax(0,1fr);gap:11px}
+ #pop .encLesson .encHead{font-size:.82rem;gap:3px;padding-bottom:5px}
+ #pop .encLesson .encMap{padding:5px 7px 7px;margin:auto;width:min(100%,440px)}
+ #pop .encLesson .encChart{max-width:min(100%,44vh);margin:4px auto}
+ #pop .encLesson .encCards span{padding:2px}
+ #pop .encLesson .encRight{gap:6px}
+ #pop .encLesson .encRight p{font-size:1rem;line-height:1.55}
+ #pop .encLesson .encNote{font-size:.9rem;padding:.3em .55em}
+ #pop .encLesson .encChoices{margin:0}
+ #pop .encLesson .encAction,#pop .encLesson .encAlt{min-height:39px;font-size:1rem;padding:7px}
+ #pop .encLesson .encNav{gap:10px}
+}
+@media(max-height:520px) and (orientation:landscape){
+ #pop .encLesson .encLayout{grid-template-columns:46% 1fr;gap:14px}
+ #pop .encLesson .encChart{max-width:64vh}
+}
+#pop .encLesson .encPin.encPick{cursor:pointer;border-radius:50%}
+#pop .encLesson .encPin.encPick .face{border-color:#ffe7a0;box-shadow:0 0 0 2px #dfa84b,0 0 15px #f2b620cc}
+#pop .encLesson .encPin.encPick:focus-visible{outline:3px solid #fff;outline-offset:3px}
+#pop .encLesson .encTrace p{font-size:.95em;color:#d8ba80;line-height:1.6;margin:8px 0}

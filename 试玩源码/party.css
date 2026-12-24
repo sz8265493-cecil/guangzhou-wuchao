@@ -1,0 +1,66 @@
+.face.newcrew{background-image:url(@crew)}
+.dialog.preparation{width:min(1010px,95vw);padding:clamp(18px,2.5vw,32px);gap:14px;grid-template-columns:minmax(0,1fr);background:radial-gradient(ellipse at 20% 0,#23454a,#071c21 80%)}
+.draftWrap{display:grid;grid-template-columns:1.9fr 1fr;gap:22px}
+.draftWrap>div{min-width:0}
+.brief{margin-bottom:14px}
+.brief p{margin:.35em 0}
+.recruits{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.recruit{display:flex;position:relative;text-align:left;align-items:center;padding:8px;gap:9px;border-radius:5px;background:#081e22;border:1px solid #65818088;color:#e9eadc}
+.recruit.chosen{border-color:#dfbf76;box-shadow:inset 0 0 18px #c69d4126;background:#35423b}
+.recruit:hover,.lineup button:hover{border-color:#ffedb9}
+.recruit strong,.recruit em,.recruit small,.claws small{display:block;font-style:normal;line-height:1.5}
+.recruit em{color:#d7bd82;font-size:.88rem}
+.recruit small,.profile small,.brief small,.claws small,.draftTip{color:#b7cfc4;font-size:.81rem}
+.dialog .recruit .face{width:40%;max-width:78px;flex-shrink:0;border-radius:3px;border:0}
+.recruit i{position:absolute;top:3px;right:4px;font:500 13px/18px system-ui;color:#aed0c7;width:18px;text-align:center}
+.recruit.chosen i{color:#242619;background:#efd399;border-radius:50%}
+.profile{background:#071b2088;display:flex;flex-direction:column;gap:10px;padding:14px;border:1px solid #c2ac7466;border-radius:4px}
+.profile p,.clawlist{line-height:1.65;font-size:.96rem}
+.profile b,.castGrid b,.paper b{color:var(--gold)}
+.lead{display:flex;align-items:center;gap:10px}
+.dialog .lead .face{width:29%;border-radius:6px}
+.lead h3{margin-bottom:.4em}
+.lead span,.equipmentline{font-size:.85rem;color:#cadacf}
+.draftTip{margin:12px 0 7px}
+.lineup,.claws,.draftFoot{display:flex;flex-wrap:wrap;align-items:center;gap:7px}
+.lineup button,.claws button,.draftFoot button:not(.mainbtn){padding:8px 11px;border:1px solid #8ca69870;background:#103239;border-radius:4px}
+.lineup small{color:#a8d7c7}
+.claws{margin-top:10px;font-size:.9rem}
+.claws small{width:100%}
+.claws .highlight,.lineup .highlight{color:#ffe2a1;border-color:#d0a455}
+.draftFoot{justify-content:flex-end;padding-top:12px;border-top:1px solid #8ca69860}
+.draftFoot .mainbtn{min-width:32%}
+.lvtrack{display:grid;grid-template-columns:repeat(10,1fr);font:600 .85rem/1.7 system-ui;text-align:center;color:#f0e6c9}
+.lvtrack span{background:#325253}
+.lvtrack small{display:block;font:400 .75rem/1.7 system-ui;border:0;padding:0;background:#0003}
+.lvtrack .here{outline:1px solid #ffd581;color:#ffe298;background:#605134}
+.skillbtn{display:flex;align-items:center;gap:10px;border:1px solid #a5b89855;color:#f6d891;background:#304742;padding:6px 10px;border-radius:4px;font-size:.94rem}
+.skillbtn span{margin-left:auto;color:#acd5c4;font-size:.82rem}
+.skillchoices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+.skillchoices button{font-size:.88rem;padding:6px}
+.castGrid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.castGrid details{margin-top:.7em}
+.castGrid summary{cursor:pointer;color:var(--gold)}
+.merchants{grid-template-columns:repeat(9,minmax(0,1fr));gap:4px}
+.merchants button{flex-direction:column;gap:3px;font-size:.79rem;padding:5px 1px}
+@media(max-width:900px){
+.draftWrap{grid-template-columns:1fr}
+.dialog.preparation{width:min(625px,96vw)}
+.draftFoot{position:sticky;bottom:-18px;background:#0c252afa;padding:10px 0;z-index:1}
+.profile{padding:10px}
+.dialog .lead .face{width:65px}
+.castGrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:590px){
+.dialog.preparation{padding:14px;gap:10px}
+.recruit{padding:6px 1px;gap:4px;flex-direction:column;text-align:center}
+.recruit strong,.recruit em{font-size:.86rem}
+.recruit small{font-size:.72rem}
+.dialog .recruit .face{width:54%}
+.draftFoot{bottom:-14px}
+.lineup button,.claws button{padding:6px;font-size:.8rem}
+.merchants{grid-template-columns:repeat(3,minmax(0,1fr))}
+.merchants button{flex-direction:row;gap:6px}
+.skillchoices{grid-template-columns:1fr}
+}
+.dialog .profile .mutebtn{flex:0 0 auto;margin-top:auto}

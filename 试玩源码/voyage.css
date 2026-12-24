@@ -1,0 +1,89 @@
+#years,#quay{display:flex;position:absolute;align-items:stretch;z-index:3;gap:4px;font-family:var(--song)}
+#years{top:4.3%;left:50%;translate:-44% 0;padding:4px;background:#051f26dc;border:1px solid #f6cd8473;box-shadow:0 4px 15px #01192180;border-radius:6px}
+#years button{display:grid;gap:.25em;color:#f2dfb8;padding:.5em clamp(10px,1.35vw,26px);font-size:1.06rem;letter-spacing:.09em;min-width:5.4vw}
+#years button small{font-size:.73em}
+#years button.currentYear,.chosen{background:linear-gradient(110deg,#ffe19a,#d3a559);color:#212427;border-radius:3px;text-shadow:0 0 1px #53290226}
+#quay{right:3.5%;top:calc(4% + clamp(42px,3.5vw,66px) + 14px);gap:9px}
+.dockbtn{padding:.55em .95em;border:1px solid #e2bd78b5;color:var(--gold);font-size:1rem;background:#051e25f2;box-shadow:0 4px 13px #0005;border-radius:4px}
+.dockbtn b{color:#fff1bf}
+.stamp.rest{background:#176652}
+#atlas[data-year="4"] .panorama{filter:hue-rotate(-12deg) saturate(1.16) brightness(.8)}
+#atlas[data-year="2"] .panorama{filter:hue-rotate(12deg) saturate(.93)}
+#atlas[data-year="3"] .panorama{filter:saturate(.58)}
+#atlas[data-year="1"] .panorama{filter:hue-rotate(14deg)}
+#atlas .label{font-size:clamp(14px,1.2vw,20px);gap:.47em}
+#atlas .synopsis h1{font-size:clamp(25px,2.65vw,52px)}
+#atlas .synopsis p{max-width:44vw}
+#brand .wordmark{font-size:clamp(54px,5.65vw,138px)}
+#field.siege:before{background-image:var(--gateArt)}
+#field.siege:after{background:radial-gradient(ellipse at center,transparent 48%,#3409065e)}
+.face.monster{background-image:url(@foes);background-size:400% 400%;background-position:var(--pos)}
+.shop.dialog{width:min(760px,94vw);gap:15px;padding:clamp(18px,4vh,32px);grid-template-columns:minmax(0,1fr)}
+.shop h2{padding-right:1.6em}
+.wallet{font-size:1.03rem;color:#d0e5d6}.wallet b,.reward{color:var(--gold)}
+.merchants,.slots,.kitbar{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+.merchants{grid-template-columns:repeat(4,minmax(0,1fr))}
+.merchants button,.slots button,.kitbar button,.petitions button{background-color:#0a252a;border:1px solid #b2be9966;border-radius:4px;padding:9px;display:flex;align-items:center;justify-content:center;gap:9px}
+.slots button{display:grid;gap:4px}.slots b{font-family:var(--song);font-size:1.18em}.slots small{opacity:.85}
+.merchants .face{width:42px;flex-shrink:0;border-color:#dec791}
+.wares,.foelist{display:grid;gap:7px;max-height:38dvh;overflow-y:auto;scrollbar-width:thin;scrollbar-color:#ba9e63 #082025}
+.ware,.foelist article{display:flex;align-items:center;justify-content:space-between;gap:16px;background:#071f24b8;border-left:2px solid #9eae9855;padding:14px}
+.ware.worn{border-color:#74d2af;background:#13423f}
+.ware h3 small{color:#87d8be;font:500 .75em system-ui}
+.ware p,.foelist p{margin-top:.36em;font-size:.96em;color:#d6e6dc;line-height:1.5}
+.buyrow{display:flex;flex-shrink:0;gap:7px;flex-wrap:wrap}
+.buyrow button{min-height:37px;padding:7px 10px;font-size:.95em}
+.buy{background:#f1cb83;color:#2f210e;border-radius:3px;font-weight:600}
+.shop .mainbtn{min-height:40px;max-width:280px;justify-self:center}
+.foelist article{justify-content:flex-start}.foelist .face{flex-shrink:0;width:60px}.foelist span{display:block;color:#b1e6d6;font-size:.91em;margin-top:4px}.foelist{max-height:51dvh}
+#panel{gap:clamp(10px,1.6vh,19px);padding-block:clamp(10px,1.8vh,25px)}
+.kitbar{gap:5px}
+.kitbar button{font-size:.86rem;padding:9px 2px;gap:4px;flex-wrap:wrap;color:#b9cac6;border-color:#71918952}
+.kitbar small{color:#d6b979}
+.kitbar .ready{background:#123d3c;color:#d2ffdf;border-color:#82ccb194}
+#endbar{position:sticky;bottom:-1px;background:#0c2329;z-index:3;box-shadow:0 -6px 12px #0c232990;padding:5px 0}
+#endbar button{min-height:40px}
+.token.tail{background:repeating-radial-gradient(ellipse,#2b544b,#25453e 4px,#648166 6px);width:9%;height:8%;display:grid;place-items:center;align-content:center;border-radius:42%;font:700 1.95cqw var(--song);color:#ffedbc;text-shadow:1px 1px 3px black;border-color:#ffbd7c}
+.terrainTag{fill:#ffcda2;paint-order:stroke;stroke:#412315;stroke-width:4px;font-size:14px;font-weight:bold}
+.hazard:not(.allowed):not(.current){fill:#653b3099}
+#board .badges b:first-child{min-width:1.15em;text-align:center}
+.token.enemy .badges b:first-child{background:#7a2f1f;color:#fff1c8;border:1px solid #f0ba7e}
+.pool,.formula{display:flex;justify-content:center;align-items:center;gap:8px;flex-wrap:wrap;text-align:center}
+.pool{min-height:48px}
+.ten{font:700 1.45rem Georgia,serif;width:2.2em;aspect-ratio:1;display:grid;place-items:center;background:conic-gradient(from 20deg,#698381,#d4dad2,#739795,#809b94,#d1dcd7,#698381);clip-path:polygon(50% 0,81% 15%,99% 49%,83% 80%,50% 100%,17% 80%,1% 49%,19% 15%);color:#132c30;animation:d10 .45s ease-out}
+.ten.hit{background:conic-gradient(from 20deg,#edaa54,#ffeab2,#ebb055,#ffc767,#ffecb6,#edaa54);color:#4c1a07}
+@keyframes d10{from{transform:rotate(-180deg) scale(.4)}to{transform:none}}
+.dicebox h2{text-align:center;font-size:1.4rem}
+#board.courtBoard{width:min(90cqw,720px);aspect-ratio:auto}
+.petition{background:radial-gradient(ellipse at 50% 30%,#164146,#071c22);border:1px solid #d5b174;outline:1px solid #b29d62;outline-offset:-6px;color:#f9e5bb;padding:clamp(20px,4vw,55px);box-shadow:0 10px 35px #061217ad}
+.petition h2{letter-spacing:.16em;font-size:2rem;text-align:center}.petition p,.mission p{margin-top:15px;line-height:1.75}
+.signs{display:flex;gap:13px;justify-content:center;padding:22px 0}.signs i{padding:12px 5px;border:1px solid #bbae87;font:700 1.13rem var(--song);color:#b6aa8f;opacity:.35}.signs i.full{background:#e1b36b;color:#3c210f;opacity:1}
+.petitions{display:grid;grid-template-columns:1fr 1fr;gap:10px}.petitions button{flex-direction:column;align-items:start;text-align:left;padding:15px}.petitions b{font:700 1.2rem var(--song)}.petitions span{font-size:.9rem;line-height:1.5}
+@media(max-height:800px){.kitbar button{padding:6px 1px}.verb{min-height:34px}.turncard{gap:6px}.tip{min-height:0}#panel{gap:9px}#panel .crew .face{width:34px}.shop.dialog{gap:10px}}
+@media(max-width:1110px){.squad{display:none}#years{translate:-48% 0}#years button{font-size:.95rem;padding:6px 9px}.dockbtn{font-size:.9rem}.synopsis p{line-height:1.4}}
+@media(max-aspect-ratio:1/1){
+ #brand{top:2.4%;left:4%}#brand .wordmark{font-size:clamp(36px,8.4vw,64px)}#brand .subtitle{font-size:11px;margin-top:2px}
+ #years{left:5%;width:90%;top:12.4%;translate:0;justify-content:space-between}#years button{flex:1;padding:6px 1px;font-size:1rem}
+ #quay{right:5%;top:67.2%}.dockbtn{font-size:12px;padding:7px 10px}
+ #atlas .label{font-size:clamp(11px,3vw,17px);padding:.37em .53em}
+ #atlas .pin{--size:clamp(32px,9vw,54px)}
+ #atlas .synopsis p{max-width:91vw;font-size:13px;line-height:1.45}
+ #atlas .synopsis h1{font-size:24px;line-height:1.4;margin:3px 0}
+ #voyage{padding:0 5vw 2vh;gap:1.45vh}
+ #field.court{height:auto;container-type:inline-size;min-height:0;padding:14px 0}
+ .petition{padding:20px}.petition h2{font-size:1.5rem}.signs{padding:12px 0}.petitions button{padding:11px}.petition p{font-size:13px;margin-top:8px}
+ #endbar{position:static}.merchants button{flex-direction:column;gap:3px;padding:5px 0;font-size:.86rem}
+ .merchants .face{width:32px}.slots button{padding:7px 2px;font-size:.88em}.slots b{font-size:1em}
+ .ware{display:grid;gap:6px;padding:10px}.buyrow{justify-content:flex-end}.ware p,.shop .smallnote{font-size:12px}
+ .foelist article{padding:10px;gap:10px}.foelist .face{width:44px}
+ .shop.dialog{padding:18px 14px;gap:10px}.shop.dialog h2{font-size:1.36rem}
+}
+@media(max-aspect-ratio:1/1) and (max-height:740px){
+ #quay{top:65.6%}#years{top:12%}#years button{font-size:12px;padding:3px}
+ #atlas .synopsis p{font-size:12px;line-height:1.28}#atlas .synopsis h1{font-size:20px}#voyage .eyebrow{font-size:11px}.sail{min-height:36px}
+}
+@media(orientation:landscape) and (max-height:580px){
+ #brand .wordmark{font-size:9vh}#years button{font-size:12px;padding:2px 7px}#quay{top:15%;gap:4px}.dockbtn{font-size:10px;padding:5px}
+ #atlas .pin{--size:9vh}#atlas .label{font-size:3vh}#atlas .synopsis h1{font-size:5vh}#atlas .synopsis p{font-size:3vh}
+ #field.court{overflow:auto;display:block}#board.courtBoard{width:100%}.petition{padding:15px}.petition h2{font-size:1.3em}.petition p{font-size:12px}.signs{padding:5px}.signs i{padding:5px}.petitions button{padding:8px}
+}

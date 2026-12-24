@@ -1,0 +1,31 @@
+#pop .saveRoom,#pop .saveConfirm{background:linear-gradient(145deg,#10383a,#0a2329);color:#f1e8d3;width:min(700px,94vw)}
+#pop .saveConfirm{width:min(480px,94vw);line-height:1.8}
+.saveRoom h2,.saveConfirm h2{color:#f4d597}
+.saveIntro p,.saveRow small,.oldSlot small{display:block;color:#bcd4cd;font-size:13px;line-height:1.6;margin:3px 0}
+.saveNotice{color:#93ecd5;padding:4px 0;min-height:1.7em}
+.saveRow{display:grid;align-items:center;grid-template-columns:38px minmax(0,1fr) auto;padding:16px 0;gap:10px;border-top:1px solid #cbbd9452}
+.saveRow strong{font:600 23px Georgia;color:#e7c481}.saveRow b,.oldSlot b{overflow-wrap:anywhere}
+.saveActions,.saveFoot{display:flex;gap:7px}.saveFoot{margin-top:18px;justify-content:space-between}
+.saveActions button,.saveFoot button{padding:9px 13px;letter-spacing:.03em}
+.eraseBtn{color:#ffb59d;background:#331c17a1;border:1px solid #b4746194}
+.saveConfirm input{display:block;font:inherit;color:#fcf0d2;background:#061d20;width:100%;padding:7px 10px;margin-top:5px;border:1px solid #61968f}
+.oldSlot{border-left:2px solid #cba571;padding-left:14px}
+#tools .slotControl{font-size:13px;line-height:1;white-space:nowrap;color:#ffdf9b;border:1px solid #c9a269;background:#0c302f;padding:9px}
+@media(max-width:650px){
+ .saveRow{grid-template-columns:32px minmax(0,1fr);padding:11px 0;gap:6px}
+ .saveActions{grid-column:2}.saveActions button{flex:1;padding:8px 5px}.saveFoot button{font-size:13px}
+ #atlas #quay .dockbtn{white-space:nowrap;gap:2px;letter-spacing:0;padding-inline:2px}
+ #quay .dockbtn svg{display:none}
+ #game:not([hidden])~#tools .slotControl{padding:6px 5px;letter-spacing:0;font-size:12px}
+ #gamehead h2{max-width:18vw;text-overflow:ellipsis;overflow:hidden;white-space:nowrap}
+ #game:not([hidden])~#tools{gap:3px}
+}
+@media(max-width:449px){#gamehead .turn{position:absolute;top:53px;left:3px;z-index:3;background:#092428df;padding:2px 6px;pointer-events:none}#gamehead h2{max-width:calc(100vw - 276px)}}
+.saveNotice:empty{min-height:0;padding:0}
+@media(max-width:650px){
+ #pop .saveRoom{padding:18px 20px 22px}
+ .saveRoom h2{margin-bottom:10px}
+ .saveRow{padding:10px 0}
+ .saveRow small{line-height:1.35}
+ .saveRoom .saveFoot{margin-top:10px}
+}

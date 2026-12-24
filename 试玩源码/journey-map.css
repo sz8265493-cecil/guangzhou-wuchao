@@ -1,0 +1,112 @@
+/* 广州城行旅图。装裱区在画面外，定位用的 297 × 210 毫米不含网页边框。 */
+#pop .jmDlg{
+ animation:none; /* 貼圖前後固定紙面，避免通用彈窗的進場位移干擾對位。 */
+ width:min(97vw,1340px,calc(117dvh + 343px));max-height:95dvh;position:relative;align-self:start;margin-top:max(0px,calc(2.5dvh - 14px));
+ display:grid;grid-template-columns:minmax(0,1fr);gap:14px;padding:clamp(15px,1.8vw,28px);
+ background:radial-gradient(ellipse at 18% 0%,#224946,#0c2d2f 55%,#082226);
+ border-color:#d5b775;outline-color:#b6915269;scrollbar-width:thin
+}
+.jmDlg>h2{display:none}
+.jmDlg .jmHead,.jmDlg .jmRow,.jmDlg .jmCount,.jmDlg .jmTools,.jmDlg .jmTabs{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.jmDlg .jmHead>div{display:flex;align-items:baseline;gap:17px;flex-wrap:wrap;flex-direction:row-reverse}
+.jmDlg .jmHead strong{font:700 clamp(23px,2.3vw,34px)/1.1 var(--song);color:#ffdf9f;letter-spacing:.16em}
+.jmDlg small{color:#c1d6c9;font:400 13px/1.5 system-ui,"PingFang SC",sans-serif}
+.jmDlg .jmHead small{letter-spacing:.1em;color:#b6cac0}
+.jmDlg button,.jmDlg select{font-size:14px;line-height:1.28;min-width:0;border:1px solid #ba995782;border-radius:5px;padding:9px 11px;background:#0d292b;color:#ffe6ba}
+.jmDlg button:hover:enabled{background-color:#204442;border-color:#dbbd78}
+.jmDlg .jmHead button{font-weight:600;white-space:nowrap}
+.jmDlg .jmGrid{display:grid;grid-template-columns:minmax(0,1fr) clamp(260px,23vw,316px);gap:clamp(15px,2vw,27px);align-items:start}
+.jmDlg .jmStage{min-width:0}
+.jmDlg .jmFrame{
+ position:relative;padding:clamp(4px,.66vw,10px);border:1px solid #d1b17b;
+ background:repeating-linear-gradient(92deg,#462b1c,#2f1f19 5px,#432a1b 8px,#5c3b28 10px);
+ box-shadow:inset 0 0 0 2px #453023,inset 0 0 0 3px #9d6d42,0 7px 25px #051a1c91
+}
+#jmWindow{
+ position:relative;overflow:auto;aspect-ratio:297/210;overscroll-behavior:contain;
+ background:#b8a276;outline:1px solid #e9d1a4;scrollbar-width:none;cursor:default;
+ touch-action:pan-x pan-y pinch-zoom
+}
+#jmWindow::-webkit-scrollbar{display:none}
+#jmWindow.zoomed{cursor:grab}
+#jmWindow.zoomed:active{cursor:grabbing}
+#jmWindow:focus-visible{outline:2px solid #ffe597}
+#jmSheet{position:relative;aspect-ratio:297/210;width:100%;background-image:none;background-position:top center;background-repeat:no-repeat;background-size:100% auto;background-color:#f5e5c6;overflow:hidden;user-select:none}
+#jmDelta,#jmOver,.jmLabels{position:absolute;inset:0;width:100%;height:100%;display:block}
+/* 图心和纸版共用一个坐标系。居中裁切，不拉伸城墙、河岸和屋瓦。 */
+#jmDelta{left:calc(100% * 13.5 / 297);top:calc(100% * 15 / 210);width:calc(100% * 270 / 297);height:calc(100% * 174 / 210);object-position:center;object-fit:cover;pointer-events:none}
+#jmOver .jmArtwork{position:absolute;inset:0;display:block;width:100%;height:100%;pointer-events:none}
+#jmOver .jmLabels{pointer-events:none}
+#jmOver .jmScene{pointer-events:visiblePainted;cursor:pointer;outline:none}
+#jmOver .jmBadge{pointer-events:all;cursor:pointer}
+#jmOver .jmScene:focus-visible{outline:1.5px solid #fff0aa;outline-offset:1px}
+#jmPointer{
+ position:absolute;z-index:2;pointer-events:none;transform:translate(-50%,-50%);
+ width:clamp(23px,5.3%,84px);aspect-ratio:1;border-radius:50%;
+ outline:2px solid #fff1b6;box-shadow:0 0 0 3.5px #733d1f,inset 0 0 8px #ffd06988
+}
+.jmDlg .jmCluster{display:grid;gap:5px}
+.jmDlg .jmCluster>div{display:flex;flex-wrap:wrap;gap:5px}
+.jmDlg .jmCluster button{padding:7px 10px;font-weight:600;min-width:40px;min-height:34px}
+.jmDlg .jmCluster button[aria-pressed=true]{color:#173634;background:#e6c38b;border-color:#f0d198}
+.jmDlg .jmSample svg{display:block;width:100%;height:100%;pointer-events:none}
+.jmDlg .jmUnseen{font:700 20px/1.4 var(--song);color:#ffe4af}
+.jmDlg .jmTools{margin-top:10px;justify-content:flex-end}
+.jmDlg .jmTools small{margin-right:auto;display:block}
+.jmDlg .jmTools button{font-size:18px;line-height:1;min-width:37px;padding:8px}
+.jmDlg #jmScale{font-size:14px;line-height:18px;min-width:65px}
+#jmSide{min-width:0;align-self:center;display:grid;grid-template-columns:minmax(0,1fr);align-content:start;gap:13px}
+.jmDlg .jmCount{color:#f0d9ac;align-items:baseline}
+.jmDlg .jmCount b{font:700 29px/1 var(--song);color:#ffd48a}
+.jmDlg .jmMeter{height:3px;background:#d0c89e2e}
+.jmDlg .jmMeter i{display:block;height:100%;background:#e2b85f}
+.jmDlg .jmTabs{gap:0;padding:3px;border:1px solid #b29d6566;border-radius:6px}
+.jmDlg .jmTabs button{flex:1;border:0;color:#d4e2d8}
+.jmDlg .jmTabs button.on,.jmDlg .jmMain{background:#e9c37b;color:#153735;font-weight:700}
+.jmDlg .jmTabs button.on:hover,.jmDlg .jmMain:hover:enabled{background:#f7df9e}
+.jmDlg .jmFocus{display:grid;grid-template-columns:64px minmax(0,1fr);gap:13px;align-items:center}
+.jmDlg .jmFocus h3{font:700 21px/1.3 var(--song);margin:4px 0 0;color:#fff0ce;overflow-wrap:anywhere}
+.jmDlg .jmSample{width:100%;aspect-ratio:1;background:transparent}
+.jmDlg .jmNote{font-size:14px;line-height:1.65;margin:0;color:#d1e2da;overflow-wrap:anywhere}
+.jmDlg .jmMain,.jmDlg .jmPrint{padding:11px;font-size:16px}
+.jmDlg .jmChoose{display:grid;gap:5px;min-width:0;color:#c4d6c9;font-size:13px}
+.jmDlg .jmRow button{flex:1;white-space:nowrap}
+.jmDlg .jmRow .jmFind{flex:0 0 auto;color:#ffde9e}
+.jmDlg .jmXY{display:inline-block;padding:1px 4px;line-height:1.4;background:#eac779;color:#14392e;border-radius:3px;font-family:var(--song)}
+.jmDlg select{color:#fff4d6;width:100%;background:#102929;border-color:#8fae9969}
+.jmDlg .jmFoot{display:grid;gap:5px;text-align:center;margin-top:2px}
+.jmDlg .jmPrint{background:#94412d;color:#fff0cf;border-color:#bd7854;font-weight:700;letter-spacing:.09em}
+.jmDlg .jmPrint:hover:enabled{background-color:#a75235}
+.jmDlg .jmFoot small{font-size:12px}
+@media(max-width:850px){
+ #pop .jmDlg{width:min(720px,calc(100vw - 26px));max-height:95dvh;padding:15px;gap:12px}
+ .jmDlg .jmGrid{grid-template-columns:minmax(0,1fr);align-items:start;gap:9px}
+ .jmDlg .jmHead>div{display:grid;gap:4px}
+ .jmDlg .jmHead small{font-size:11px}
+ .jmDlg .jmHead strong{letter-spacing:.09em}
+ .jmDlg .jmHead button{padding:8px 10px}
+ .jmDlg .jmTools{gap:5px;margin-top:6px}
+ .jmDlg .jmTools small{font-size:12px}
+ #jmSide{gap:7px}
+ .jmDlg .jmFocus{grid-template-columns:52px minmax(0,1fr)}
+ .jmDlg .jmCount b{font-size:23px}
+ .jmDlg .jmFocus h3{font-size:18px}
+ .jmDlg select{font-size:16px}
+}
+@media(max-width:384px){.jmDlg .jmTools small{font-size:0}.jmDlg .jmTools small:after{content:"点图景或编号";font-size:12px}}
+@media print{
+ html:has(#jmSheet),body:has(#jmSheet){width:297mm!important;height:210mm!important;margin:0!important;overflow:hidden!important;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+ body:has(#jmSheet)>:not(#app):not(svg),#app:has(#jmSheet)>:not(#pop),.jmDlg>:not(.jmGrid),.jmDlg #jmSide,.jmDlg .jmTools{display:none!important}
+ body:has(#jmSheet)>svg{position:fixed!important;inset:0 auto auto 0!important;width:0!important;height:0!important;overflow:hidden!important;display:block!important}
+ #app:has(#jmSheet),#pop:has(#jmSheet),#pop .jmDlg,.jmDlg .jmGrid,.jmDlg .jmStage,.jmDlg .jmFrame,#jmWindow{
+  display:block!important;position:static!important;inset:auto!important;transform:none!important;overflow:visible!important;
+  border:0!important;outline:0!important;padding:0!important;margin:0!important;width:auto!important;height:auto!important;
+  min-width:0!important;max-width:none!important;max-height:none!important;aspect-ratio:auto!important;
+  animation:none!important;background:none!important;box-shadow:none!important;backdrop-filter:none!important;filter:none!important
+ }
+ #jmSheet{position:fixed!important;top:0!important;left:0!important;width:297mm!important;height:210mm!important;transform:none!important}
+ #jmOver .jmHits,#jmPointer{display:none!important}
+ #jmOver .jmScene{outline:none!important}
+}
+
+
